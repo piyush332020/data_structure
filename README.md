@@ -456,6 +456,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/piyush332020/data_structure/tree/master/0189-rotate-array) |
+| [0263-ugly-number](https://github.com/piyush332020/data_structure/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/piyush332020/data_structure/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/piyush332020/data_structure/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/piyush332020/data_structure/tree/master/0326-power-of-three) |
