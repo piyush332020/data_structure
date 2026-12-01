@@ -229,6 +229,7 @@
 | [0169-majority-element](https://github.com/piyush332020/data_structure/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/piyush332020/data_structure/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/piyush332020/data_structure/tree/master/0229-majority-element-ii) |
+| [0264-ugly-number-ii](https://github.com/piyush332020/data_structure/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/piyush332020/data_structure/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/piyush332020/data_structure/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/piyush332020/data_structure/tree/master/0424-longest-repeating-character-replacement) |
@@ -371,6 +372,7 @@
 | [0115-distinct-subsequences](https://github.com/piyush332020/data_structure/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/piyush332020/data_structure/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/piyush332020/data_structure/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/piyush332020/data_structure/tree/master/0264-ugly-number-ii) |
 | [0322-coin-change](https://github.com/piyush332020/data_structure/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/piyush332020/data_structure/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/piyush332020/data_structure/tree/master/0486-predict-the-winner) |
@@ -454,6 +456,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/piyush332020/data_structure/tree/master/0189-rotate-array) |
+| [0264-ugly-number-ii](https://github.com/piyush332020/data_structure/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/piyush332020/data_structure/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/piyush332020/data_structure/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/piyush332020/data_structure/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -581,6 +584,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/piyush332020/data_structure/tree/master/0264-ugly-number-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/piyush332020/data_structure/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/piyush332020/data_structure/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/piyush332020/data_structure/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
