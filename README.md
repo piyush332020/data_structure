@@ -482,6 +482,7 @@
 | [0523-continuous-subarray-sum](https://github.com/piyush332020/data_structure/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/piyush332020/data_structure/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/piyush332020/data_structure/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/piyush332020/data_structure/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/piyush332020/data_structure/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/piyush332020/data_structure/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/piyush332020/data_structure/tree/master/1137-n-th-tribonacci-number) |
@@ -519,6 +520,7 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/piyush332020/data_structure/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/piyush332020/data_structure/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/piyush332020/data_structure/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/piyush332020/data_structure/tree/master/0684-redundant-connection) |
 | [0797-all-paths-from-source-to-target](https://github.com/piyush332020/data_structure/tree/master/0797-all-paths-from-source-to-target) |
 | [1192-critical-connections-in-a-network](https://github.com/piyush332020/data_structure/tree/master/1192-critical-connections-in-a-network) |
@@ -536,6 +538,7 @@
 | [0200-number-of-islands](https://github.com/piyush332020/data_structure/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/piyush332020/data_structure/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/piyush332020/data_structure/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/piyush332020/data_structure/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/piyush332020/data_structure/tree/master/0684-redundant-connection) |
 | [0797-all-paths-from-source-to-target](https://github.com/piyush332020/data_structure/tree/master/0797-all-paths-from-source-to-target) |
 | [0994-rotting-oranges](https://github.com/piyush332020/data_structure/tree/master/0994-rotting-oranges) |
@@ -592,6 +595,7 @@
 | ------- |
 | [0078-subsets](https://github.com/piyush332020/data_structure/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/piyush332020/data_structure/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/piyush332020/data_structure/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/piyush332020/data_structure/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/piyush332020/data_structure/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/piyush332020/data_structure/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
